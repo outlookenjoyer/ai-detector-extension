@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  ai-detector:
+    build: .
+    container_name: ai_detector_api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./weights:/app/weights
+    restart: unless-stopped
+    environment:
+      - PYTHONUNBUFFERED=1

@@ -1,0 +1,40 @@
+.ai-detector-popup {
+    position: absolute;
+    z-index: 2147483647;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #333;
+}
+
+.ai-detector-popup button {
+    background: #4285f4;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 6px 12px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.ai-detector-popup button:hover {
+    background: #3367d6;
+}
+
+.ai-detector-popup .loading {
+    color: #666;
+    font-style: italic;
+}
+
+.ai-detector-select {
+    margin-bottom: 10px;
+    padding: 5px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    width: 100%;
+    font-size: 12px;
+}
